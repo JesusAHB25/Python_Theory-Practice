@@ -1,0 +1,162 @@
+1. Introduction to Python:
+  Python uses clear and readable syntax, it has a huge global community and a wealth of documentation, it is perfect for Data Science, because of its scientific computing libraries, such as Pandas, NumPy, SciPy, and Matplotlib, and it can even be used for AI,
+  with libraries like TensorFlow, PyTorch, Keras and Scikit-learn, and it can also be used for Natural Language Processing (NLP using the Natural Language Toolkit (NLTK). Python cokmmunity has a well-documented history of paving the way for diversity and inclusion
+  efforts in the tech industry as a whole.
+2. Introduction to Jupyter:
+  Is a freely available web application that enables creation and sharing of documents containing equations, live coding, visualizations, and narrative text. Jupyter revolves around notebooks, documents containing a mix of code, visualizations, narrative text, 
+  equations, and multimedia content. These notebooks allow users to create, share, and collaborate on computational projects seamlessly.
+  Key Features of Jupyter
+ 3. Here are some key features and advantages of Jupyter:
+  -Interactive Computing: Jupyter notebooks enable users to write and execute code interactively. This means you can run code cells individually and see the output immediately, fostering an iterative approach to coding and experimentation.
+  -Support for Multiple Languages: While Jupyter was initially developed for Python (hence the name, which stands for Julia, Python, and R), it now supports various programming languages through its kernel system. This flexibility makes 
+  Jupyter suitable for various computational tasks and interdisciplinary collaboration.
+  -Rich Output: Jupyter Notebooks support rich media integration, allowing users to generate interactive plots, charts, images, videos, and more directly within the document. This makes visualizing data, communicating findings, and creating compelling narratives easier.
+  -Integration with Data Science Libraries: Jupyter seamlessly integrates with popular libraries and frameworks used in the data science ecosystem, such as NumPy, Pandas, Matplotlib, sci-kit-learn, TensorFlow, and PyTorch. This allows users to leverage the full power of 
+  these tools within the notebook environment for tasks like data manipulation, visualization, machine learning, and deep learning.
+  -Collaboration and Sharing: Jupyter promotes collaboration and reproducibility by allowing users to share their notebooks with others via email, GitHub, or the Jupyter Notebook Viewer. This facilitates knowledge sharing, peer review, and interdisciplinary collaboration,
+  as users can easily exchange ideas, code snippets, and best practices.
+4. Getting Started with Jupyter
+  It is basically a development environment for notebook, code and data.
+
+5. Data Types: https://labs.cognitiveclass.ai/v2/tools/jupyterlite?ulid=ulid-5baa5371660d72bae98b3efbf523c8cae98184c9
+  Integer numbers (int), numbers with decimals (float) and "text" (str). And to check the type of something you can use the command type(whatever you wanna check)
+  -Integers: Can be negative or positive and there's finite range of integers but it is still arge.
+  -Float: Are real numbers, but basically can show numbers with decimals.
+  -Boolean: Can take two values, "True" and "False", using the type command it will give you the type "bool", if we cast a boolean "True" or "False" to int, it will give you: int(True) = 1, int(False) = 0, and vice versa, if you cast a bool(1) and bool(0) it will give you
+  "True" and "False"
+6. Changing expression type: 
+  You could change the type of an expression simply by inputing the preferred type, for example, if you got an integer, and then you wanted to change it to a float, you will type "float(2)" and it will change it to a float. And the same with strings or text
+  if your text includes an integer value, you can input "int('1')" and it will give you just the number, but if you try to change an str value to an integer, it will give you an error, like int('A'). but you can change an integer or float to an str value.
+7. Expressions and Variables:
+  -Expressions: Describe a type of operation like mathematical operations, basic arithmetic operations, the numbers within an operation are called operands, and the arithmetic signs (+,-,*,/...) are called operators. And with division, you can use / to generate a float
+  and // to generate an integer (no decimals), python follows mathematical conversions when writing mathematical expressions.
+  -Variables: We can use variables to store values, for example "my_variable = 1) and if you print it, it will show the value of the variable, and we can also assign operations to a variable.
+8. Strings:
+  -A string is a sequence of characters contained with in single or two quotes: "Jesus Hernandez", 'Jesus Hernandez'. A string can be spaces or digits "1 2 3 4 5 6", and it can also be special characters '@#2_#]&*^%$', each strings has an ordered sequence, and can be 
+  access starting on 0. And each letter can be access with the following: Name = "Jesus Hernandez". Name[0]:J. And you can also use negative indexes.
+  -Slicing: Slicing is thinking the string as a list, where you can extract letters within a range, just like in excel 'Name = "Jesus Hernandez"', Name[0:4] = "Jesu"
+  -Stride: Name[::2]: "JssHradz" Where the 2 selects every second variable.
+  -Len: Obtain the lenght of the string. Len(Name)=15
+  -Concatening: Addition symbol between two strings to obtain a new one with both strings, like forming a sentence.
+  We can also replicate the values of string by multiplying.
+  -String Immutability: You can't change the value of a string, but you can create a new one concatenating another one. 
+ -Escape Sequences: \ are meant to proceed escape sequences, those are strings that are difficult to input. For example \n represents a new line. and \t represents a tab between a sentence, and if you want to include a backslash (\) you should include both, and it
+  will only show one.
+9. Strings Methods: Strings are sequences, and as such have applied methods that work for strings and tuples. 
+  When you apply a method to a string A, it will generate a new string B, that might be similar to A, but it's a new string. EXAMPLE: 
+  upper()
+  A = "Thriller is the sixth studio Album"
+  B = A.upper()
+  B = "THRILLER IS THE SIXTH STUDIO ALBUM"
+  replace()
+  A = 'Michael Jackson is the best'
+  B = A.replace('Michael','Janet')
+  B = 'Janet Jackson is the best'
+  find()
+  Name = 'Jesus Hernandez'
+  Name.find('He') = 7
+10. String Interpolation (f-strings): They are prefixed with 'f' and use curly braces {} to enclose the variables that will be formatted. For example:
+  name = "John"
+  age = 30
+  print(f"My name is {name} and I am {age} years old.")
+
+  My name is John and I am 30 years old.
+  -str.format(): This is another way to format strings in Python. It uses curly braces {} as placeholders for variables which are passed as arguments in the format() method. For example:
+  name = "John"
+  age = 50
+  print("My name is {} and I am {} years old.".format(name, age))
+
+  My name is John and I am 50 years old.
+  -% Operator: This is one of the oldest ways to format strings in Python. It uses the % operator to replace variables in the string. For example:
+  name = "Johnathan"
+  age = 30
+  print("My name is %s and I am %d years old." % (name, age))
+
+  My name is Johnathan and I am 30 years old.
+11. Additional capabilities: F-strings are also able to evaluate expressions inside the curly braces, which can be very handy. For example:
+  x = 10
+  y = 20
+  print(f"The sum of x and y is {x+y}.")
+
+  The sum of x and y is 30.
+12. Raw String (r''): In Python, raw strings are a powerful tool for handling textual data, especially when dealing with escape characters. By prefixing a string literal with the letter ‘r’, Python treats the string as raw, meaning it 
+  interprets backslashes as literal characters rather than escape sequences.
+
+  Consider the following examples of regular string and raw string:
+
+  Regular string:
+
+  regular_string = "C:\new_folder\file.txt"
+  print("Regular String:", regular_string)
+
+  This will output:
+
+  Regular String:  C:
+  ew_folderile.txt
+
+  Raw string:
+
+  raw_string = r"C:\new_folder\file.txt"
+  print("Raw String:", raw_string)
+
+  Raw String: C:\new_folder\file.txt
+
+  However, in the raw string raw_string, the backslashes are treated as literal characters. This means that \n is not interpreted as a newline character, but rather as two separate characters, \ and n. Consequently, the file path is represented exactly as it 
+  appears.
+13. Sumary!!!
+Python can distinguish among data types such as integers, floats, strings, and Booleans.
+
+Integers are whole numbers that can be positive or negative.
+
+Floats are numbers that have decimal points; they can represent whole or fractional values.
+
+You can convert integers to floats using typecasting and vice-versa.
+
+You can convert integers and floats to strings.
+
+You can convert an integer or float to a Boolean: 0 becomes False, non-zero becomes True.
+
+Expressions in Python are a combination of values and operations used to produce a single result.
+
+Expressions perform mathematical operations such as addition, subtraction, multiplication, and so on.
+
+We can use // to perform integer division, which results in an integer value by discarding the fractional part.  
+
+Python follows the order of operations (BODMAS) to perform operations with multiple expressions.
+
+Variables store and manipulate data, allowing you to access and modify values throughout your code.
+
+The assignment operator "=" assigns a value to a variable.
+
+Assigning another value to the same variable overrides the previous value of that variable.
+
+You can perform mathematical operations on variables using the same or different variables.
+
+Modifying the value of one variable will affect other variables only if they reference the same mutable object.  
+
+Python string operations involve manipulating text data using tasks such as indexing, concatenation, slicing, and formatting.
+
+A string is usually written within double quotes or single quotes, including letters, white space, digits, or special characters.
+
+A string can be assigned to a variable and is an ordered sequence of characters.
+
+Characters in a string identify their index numbers, which can be positive or negative.
+
+Strings are sequences that support operations like indexing and slicing.
+
+You can input a stride value to perform slicing while operating on a string.
+
+Operations like concatenation and replication produce new strings, while finding the length of a string returns a number.
+
+You cannot modify an existing string; they are immutable. 
+
+ You can use escape sequences with a backslash (\) to change the layout of a string.  (For example, \n for a new line, \t for a tab, and \\ for a backslash, etc.)   
+
+In Python, you perform tasks such as searching, modifying, and formatting text data with its pre-built string methods.
+
+You apply a method to a string to change its value, resulting in another string. 
+
+You can perform actions such as changing the case of characters in a string, replacing items in a string, finding items in a string, and so on using pre-built string methods.
+
+14. Cheatsheet... hehehe: https://author-ide.skills.network/render?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZF9pbnN0cnVjdGlvbnNfdXJsIjoiaHR0cHM6Ly9jZi1jb3Vyc2VzLWRhdGEuczMudXMuY2xvdWQtb2JqZWN0LXN0b3JhZ2UuYXBwZG9tYWluLmNsb3VkL0lCTURldmVsb3BlclNraWxsc05ldHdvcmstUFkwMTAxRU4tU2tpbGxzTmV0d29yay9sYWJzL0NoZWF0X1NoZWV0X1dlZWstMS5tZCIsInRvb2xfdHlwZSI6Imluc3RydWN0aW9uYWwtbGFiIiwiYXRsYXNfZmlsZV9pZCI6MTA4MjMsImFkbWluIjpmYWxzZSwiaWF0IjoxNzQ2MTE4NzAwfQ.hL9iG5UY3m4SDEFnT9ai7yngHXpejcuu30P1uR83ocs
+
