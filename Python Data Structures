@@ -1,0 +1,119 @@
+1. Lists and Tuples:
+   
+  -Tuples: Are an ordered sequence, expressed as comma-separated elements within parentheses. Ratings = (10,9,6,5,10,8,9,6,2)
+   All data types can be contained in a tuple, but the type of the variable will still be tuple. Each element of a tuple can be access via an index. tuple1 = ("disco",10,1.2) tuple1[0] = "disco"
+   tuple1[1] = 10, tuple1[2] = 1.2. We can concatenate Tuples by adding them. tuple1 = ("disco",10,1.2). tuple2 = tuple1 + ("hard rock",10) = ("disco,10,1.2,"hard rock",10)
+    If we want different elements on a tuple, we can slice the tuple by using the following command tuple2 = ("disco,10,1.2,"hard rock",10), tuple2[0:3] = ("disco",10,1.2) (REMEMBER THAT THE
+   INDEX OF THOSE 3; ARE 0,1,2, so in the slicing, the second index would have to be one larger to choose the index you want. And similarly if we want the last 2 elements, the slincing will be [3:5] becaue
+   the index in the tuple reached the number 4, and to pick it we have to put a number one time larger that the one we actually want on the tuple. We can use the command len to check the lenght of the tuple,
+   and as there are 5 elements in the tuple, the result will be 5. len(("disco",10,1.2,"hard rock",10)) = 5. Tuples are immutable that means that we cannot change them, so in that case, instead of replacing the
+   values on a tuple, we would have to create a new one. if we want to sort the tuple, we use the command "sorted" and it works like this RatingsSorted = sorted(ratings) = (2,5,6,6,8,9,9,10,10), and as
+   you can see, both tuples has the same values but one is sorted increasingly, tuples can contain even more tuples, and other complex data type, accesing them by indexing methods, for example.
+   NT = (1,2,("pop","rock"),(3,4),("disco",(1,2))) => NT[2]:("pop","rock") [1]="rock" => NT[2][1] = "rock"
+
+  -Lists: Are also an ordered sequences, a list is represented with square brackets ([]), lists are like tuples, but the main reference is that lists are mutable (it can be changed), as tuples, each
+  element of a list can be accessed using an index, we can also perform slicing and it works the same as a tuple, but in this case lists can be changed (mutable), for example, if we perform the command extend
+  like this L = ["Michael Jackson",10.1,1982] L.extend(["pop",10]), it will add the new values to the end of the list, like this L = ["Michael Jackson",10.1,1982,"pop",10], and basically it is concatenating
+  but instead of creating a new list, it will just replace the original value, a different method is by using the command append, and the difference between this command and extend, is that apprend will include
+  the new elements as a new list within the original list, like this L.append(["pop",10]) = L = ["Michael Jackson",10.1,1982,["pop",10]], and the same with tuples, you can access this new list by indexing
+  , and instead of two, it will only show one new element. We can also delete an element of a list by using the command del. A = ["hard rock",10,1.2] => del(A[0]) => A = [10,1.2], we can convert a string to a list
+  by using the command split. "hard rock".split() = ["hard", "rock"], we can use the split function to separate strings on an specific characters known as a delimeter, for example "A,B,C,D".split(",") : 
+  ["A","B","C","D"], if we set a list another variable like this A = B, then both variables will reference the same list, and if we change any of the elements on A or B, both lists will change. BUT we can copy
+  lists, so instead of making both variables the same, we can do this B = A[:] and then we can create two lists with the sames elements, but that won't change if the "original" one is changed
+
+  LAB!!!! https://labs.cognitiveclass.ai/v2/tools/jupyterlite?ulid=ulid-3a989bd84a58ad6acc3fa74d7aca2e5177e1025e
+  CHEATSHEET!!! https://author-ide.skills.network/render?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZF9pbnN0cnVjdGlvbnNfdXJsIjoiaHR0cHM6Ly9jZi1jb3Vyc2VzLWRhdGEuczMudXMuY2xvdWQtb2JqZWN0LXN0b3JhZ2UuYXBwZG9tYWluLmNsb3VkL0lCTURldmVsb3BlclNraWxsc05ldHdvcmstUFkwMTAxRU4tU2tpbGxzTmV0d29yay9sYWJzL2hhbmRvdXRzL0NoZWF0X1NoZWV0X1dlZWstMi5tZD90PTE3NTAzMTY5NDIiLCJ0b29sX3R5cGUiOiJpbnN0cnVjdGlvbmFsLWxhYiIsImF0bGFzX2ZpbGVfaWQiOjEwODI1LCJhZG1pbiI6ZmFsc2UsImlhdCI6MTc1MDMxNjk0Mn0.cxY8Xj9OzZoBSbv4MjOlL5Et9iGYfs8hZ5mbqvddgtY
+  
+2. Dictionaries:
+
+ -Are a trype of collection in python, if you recall a list has indexes and elements, but the dictionary has keys and values, a key is an index by label, they are like addresses but it doesnt has to be an integer
+ we use curly brackets {}, the keys have to be immutable and unique, the values can be immutable, mutable and duplicates. {"key1":1, "key2":"2", "key3":[3,3,3],"key4":(4,4,4),("key5"):5} each key and value pair
+ is separated by a comma, we can assign the dictionary to a variable, the key is the lookup for the value, for example if we use DICT as the variable for a dictionary, and then use this command
+ DICT["key1"]:1, we can add new entries to the dictionary as follows DICT["Graduation"]="2007", this will add the value at the end of the dictionary. 
+ # Get value by keys release_year_dict['Thriller'] # Get all the keys in dictionary release_year_dict.keys() # Get all the values in dictionary release_year_dict.values() 
+ # Append value with key into dictionary release_year_dict['Graduation'] = '2007' # Verify the key is in the dictionary 'The Bodyguard' in release_year_dict
+
+3. Sets: Are a type of collection, like lists and tuples you can input different python types, but unlike lists and tuples, the are unordered this means sets do not record element position so there's no indexes
+   sets only have unique elements, there is only one of a particual element in a set, to creaet a set you use curly bracket, and then input your items, but if thereñs a repeated one it will only take the first
+   input of it, you can convert a list to a set, by using the function set, this is call type casting. album_list = ["Michael Jackson", "Thriller", "Thriller", 1982] => album_set = set(album_list) =>
+   album_set = {"Michael Jackson", "Thriller", 1982}
+  -Set Operations: Add; by using the method Add like this => A = {"Thriller","Back in Black","AC/DC"}. A.add("NSYNCS"), after that the set A will have "NSYNC" as an item.
+   Remove; you can also remove items by using the method A.remove("NSYNC") removing it from the set.
+   Check; you can check if an element is on a set using the command in. "AC/DC" in A, and if the item is in the set it will show the bool value true, and if is not, you'll get a false.
+   Mathematical Operations; Intersection; will only the elements that are in both sets, we define the intersection with "&" albumet_set_3 = album_set_1 & album_set_2
+   Union; it will show the values of both sets, album_set_1.union(album_set_2), the result will be a new set showing all of the elements in both sets.
+   Subsets; if the elements of a smaller set are within the values of a bigger set, we call it a subset, and we can check it using the method album_set_3.issubset(album_set_1) and if the values of album_set_3
+   are withing album_set_1 it will show a boolean value, in this case true, and if it isnt a subset of album_set_1 then it will throw a false.
+
+4. SUMMARY!!!
+  In Python, we often use tuples to group related data together.Tuples refer to ordered and immutable collections of elements.
+
+  Tuples are usually written as comma-separated elements in parentheses “()".
+
+  You can include strings, integers, and floats in tuples and access them using both positive and negative indices.
+
+  You can perform operations such as combining, concatenating, and slicing on tuples.
+
+  Tuples are immutable, so you need to create a new tuple to manipulate it.
+
+  Tuples, termed nesting, can include other tuples of complex data types.
+
+  You can access elements in a nested tuple through indexing.
+
+  Lists in Python contain ordered collections of items that can hold elements of different types and are mutable, allowing for versatile data storage and manipulation.
+
+  A list is an ordered sequence, represented with square brackets "[]".
+
+  Lists possess mutability, rendering them akin to tuples.
+
+  A list can contain strings, integers, and floats; you can nest lists within it.
+
+  You can access each element in a list using both positive and negative indexing.
+
+  Concatenating or appending a list will result in the modification of the same list.
+
+  You can perform operations such as adding, deleting, splitting, and so forth on a list.
+
+  You can separate elements in a list using delimiters.
+
+  Aliasing occurs when multiple names refer to the same object.
+  
+  You can also clone a list to create another list.
+
+  Dictionaries in Python are key-value pairs that provide a flexible way to store and retrieve data based on unique keys.
+
+  Dictionaries consist of keys and values, both composed of string elements.
+
+  You denote dictionaries using curly brackets.
+
+  The keys necessitate immutability and uniqueness.
+
+  The values may be either immutable or mutable, and they allow duplicates.
+
+  You separate each key-value pair with a comma, and you can use color highlighting to make the key more visible.
+
+  You can assign dictionaries to a variable.
+
+  You use the key as an argument to retrieve the corresponding value.
+
+  You can make additions and deletions to dictionaries.
+
+  You can perform an operation on a dictionary to check the key, which results in a true or false output.
+
+  You can apply methods to obtain a list of keys and values in a dictionary.
+
+  Sets in Python are collections of unique elements, useful for tasks such as removing duplicates and performing set operations like union and intersection. Sets lack order.
+
+  Curly brackets "{}" are helpful for defining elements of a set.
+
+  Sets do not contain duplicate items.
+
+  A list passed through the set function generates a set containing unique elements.
+
+  You use “Set Operations” to perform actions such as adding, removing, and verifying elements in a set.
+
+  You can combine sets using the ampersand "&" operator to obtain the common elements from both sets.
+
+  You can use the Union function to combine two sets, including both the common and unique elements from both sets.
+
+  The sub-set method is used to determine if two or more sets are subsets.
