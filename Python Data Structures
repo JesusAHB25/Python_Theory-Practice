@@ -45,7 +45,9 @@
    Subsets; if the elements of a smaller set are within the values of a bigger set, we call it a subset, and we can check it using the method album_set_3.issubset(album_set_1) and if the values of album_set_3
    are withing album_set_1 it will show a boolean value, in this case true, and if it isnt a subset of album_set_1 then it will throw a false.
 
-4. SUMMARY!!!
+4. CheatSheet: Dictionaries & Sets; https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-PY0101EN-SkillsNetwork/labs/handouts/Cheat_Sheet_Week-2_Part-2.md.html?origin=www.coursera.org
+
+5. SUMMARY!!!
   In Python, we often use tuples to group related data together.Tuples refer to ordered and immutable collections of elements.
 
   Tuples are usually written as comma-separated elements in parentheses “()".
