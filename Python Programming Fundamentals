@@ -1,0 +1,7 @@
+1. Conditions:
+   -Comparison operators; compare some values then, based on a condition, they produce a booleanm, we got several signs, the equality one ==, the less than or more than <, >.
+   and the inequality sign !=. We can also compare str using the == and != signs.
+
+2. Branching: Allow us to run different statements for different inputs. 
+   -The if statement: if the command is true, the program can run some predefined tasks, if the statement is false, the program will ignore the task.
+    
